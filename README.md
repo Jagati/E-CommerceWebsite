@@ -5,8 +5,8 @@ E-commerce website designed with microservices for user management, product cata
 https://github.com/Jagati/ProductService
 # UserAuthService
 https://github.com/Jagati/UserAuthService 
-# PaymentService
-https://github.com/Jagati/PaymentService
+# PaymentServiceForWebsite
+https://github.com/Jagati/PaymentServiceForWebsite
 # BookMyShow
 https://github.com/Jagati/BookMyShow
 # SplitWise
@@ -15,3 +15,5 @@ https://github.com/Jagati/Splitwise
 https://github.com/Jagati/UdemyAcademy
 # BlinkItECommerce
 https://github.com/Jagati/BlinkItECommerce
+# PaymentService
+https://github.com/Jagati/PaymentService
