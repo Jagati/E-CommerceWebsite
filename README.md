@@ -7,6 +7,8 @@ https://github.com/Jagati/ProductService
 https://github.com/Jagati/UserAuthService 
 # PaymentServiceForWebsite
 https://github.com/Jagati/PaymentServiceForWebsite
+# EmailService
+https://github.com/Jagati/EmailService
 # BookMyShow
 https://github.com/Jagati/BookMyShow
 # SplitWise
